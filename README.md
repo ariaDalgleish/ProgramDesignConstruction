@@ -1,4 +1,4 @@
-#Virtual Pet Game CUI and Java GUI application
+# Virtual Pet Game CUI and Java GUI application
 Developed in NetBeans 28 and JDK25
 
 The course focuses on the fundamental aspects of software design and construction. 
